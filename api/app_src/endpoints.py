@@ -1,5 +1,3 @@
-# TODO: discuss making secret storage secure
-# TODO: add more error handling, exception handling, and edge cases
 import os, pickle, user, faceauth, db
 
 from fastapi.security import APIKeyHeader
